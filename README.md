@@ -37,6 +37,10 @@ modelov5/
 - R >= 4.0
 - tidyverse, readxl, janitor, xtable, patchwork
 
+## Datos de entrada
+
+El inventario de campo (`modelov5/inventario_forestal.xlsx`, formato SIPLAFOR, hojas F01–F06) no se publica en este repositorio porque contiene la ubicación de los sitios de muestreo y otros datos del ejido Las Alazanas. Para correr el modelo, coloque su propio inventario con la misma estructura en esa ruta.
+
 ## Uso
 ```r
 # Ejecutar workflow completo

@@ -38,3 +38,6 @@ Thumbs.db
 Rplots.pdf
 Rplots.pdf
 *.pdf
+
+# Inventario de campo (datos del ejido, no publicar)
+inventario_forestal.xlsx
