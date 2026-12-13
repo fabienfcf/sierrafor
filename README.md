@@ -4,6 +4,8 @@
 
 Modelo de crecimiento, reclutamiento y mortalidad para bosques de pino-encino de zonas montañosas del noreste de México.
 
+Elaborado en la **Facultad de Ciencias Forestales (FCF) de la Universidad Autónoma de Nuevo León (UANL)**, Linares, Nuevo León, México.
+
 ## Descripción
 
 SIERRAFOR permite calcular e inferir las principales variables necesarias para la implementación de un Programa de Manejo Forestal según la **NOM-152-SEMARNAT-2023**.
@@ -70,8 +72,9 @@ Genera todas las tablas requeridas:
 
 ## Autor
 
-Dr Fabien Charbonnier  
-Facultad de Ciencias Forestales - UANL
+Dr. Fabien Charbonnier  
+Facultad de Ciencias Forestales, Universidad Autónoma de Nuevo León (FCF-UANL)  
+Linares, Nuevo León, México
 
 ## Licencia
 
